@@ -1,0 +1,5 @@
+test_runs/
+cv_test/
+final_model/
+predict_test/
+__pycache__/
